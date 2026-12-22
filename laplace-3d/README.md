@@ -39,4 +39,6 @@ infinite-plate model.
 pip install numpy matplotlib numba jupyter
 jupyter notebook Numerical_Solution_of_3D_Laplace_Equation_Code.ipynb
 ```
+## Notes and limitations
+- The full report is included as a PDF in this folder.
 
