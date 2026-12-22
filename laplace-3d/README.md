@@ -29,8 +29,10 @@ infinite-plate model.
   asymmetric
 
 ## Figures
-![Potential along three lines](FIG 1.png)
-![Contour plot and field lines](FIG_6.png)
+## Figures
+![Potential along three lines](FIG_1.png)
+![10 % deviation from the ideal capacitor along y](FIG_3.png)
+![Contour plot and electric field lines](FIG_6.png)
 
 ## How to run
 ```bash
