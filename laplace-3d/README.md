@@ -22,11 +22,11 @@ infinite-plate model.
   capacitor model between the plates and decays to 0 V outside, instead of
   staying constant, because of fringing and the grounded box.
 - Along the y-axis, the finite capacitor differs from the ideal one by more than
-  10 % beyond about **[±X.X cm]**, and by about **[XX %]** at the plate edge.
+  10 % beyond about **±2.2–2.3 cm**, and by about **20 %** at the plate edge.
 - The electric field is strongest between the plates, and is stronger on the
   side of the 10 V plate than on the side of the −5 V plate.
 - The V = 0 contour bends toward the −5 V plate because the potentials are
-  asymmetric.
+  asymmetric
 
 ## Figures
 ![Potential along three lines](FIG_1.png)
@@ -37,5 +37,4 @@ infinite-plate model.
 pip install numpy matplotlib numba jupyter
 jupyter notebook Numerical_Solution_of_3D_Laplace_Equation_Code.ipynb
 ```
-The relaxation takes a few minutes. The solution is saved as a `.npy` file
-(not included in the repository because of its size).
+
