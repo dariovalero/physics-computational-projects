@@ -27,7 +27,7 @@ and its derivative at each interface. Complex square roots handle both E < V
   light particles broaden the resonance until it is hard to distinguish.
 
 ## Figures
-![Symmetric double barrier](FIGURE_SYMMETRIC.png)
+![Symmetric double barrier](res_simetrica.png)
 ![Applied bias](res_bias.png)
 
 ## How to run
