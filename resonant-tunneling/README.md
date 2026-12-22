@@ -28,8 +28,8 @@ and its derivative at each interface. Complex square roots handle both E < V
 
 ## Figures
 ![Symmetric double barrier](res_simetrica.png)
+![Unequal barriers](res_desigual.png)
 ![Applied bias](res_bias.png)
-![Applied bias](res_desigual.png)
 
 ## How to run
 ```bash
