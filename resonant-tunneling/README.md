@@ -39,4 +39,4 @@ jupyter notebook RESONANT_TUNNELING_LAB_CODE.ipynb
 ## Notes and limitations
 - The biased case uses the mean height of each sloped barrier (a
   piecewise-constant approximation), not a full solution with a linear potential.
-- The full report is included as a PDF in this folder (if you upload it).
+- The full report is included as a PDF in this folder.
